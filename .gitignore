@@ -1,0 +1,4 @@
+echo models/> .gitignore
+echo captures/>> .gitignore
+echo __pycache__/>> .gitignore
+echo venv/>> .gitignore
