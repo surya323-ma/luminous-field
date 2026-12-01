@@ -100,4 +100,4 @@ tests/test_smoke.py   headless tests
 
 Audio-reactive particles, multi-person support, OSC/MIDI output, projector calibration mode.
 
-Author: _add your name here_
+
