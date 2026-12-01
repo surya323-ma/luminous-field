@@ -1,4 +1,1 @@
-echo models/> .gitignore
-echo captures/>> .gitignore
-echo __pycache__/>> .gitignore
-echo venv/>> .gitignore
+python -c "open('.gitignore','w',encoding='utf-8').write('models/\ncaptures/\n__pycache__/\n*.pyc\nvenv/\n')"
